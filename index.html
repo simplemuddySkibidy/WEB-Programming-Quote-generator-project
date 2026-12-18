@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Генерация цитат</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="images.svg" /> 
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Цитаты</h1>
+      <p>Короткая мысль на каждый день</p>
+    </header>
+
+    <!-- Цитата дня -->
+    <section class="card daily">
+      <span class="label">Цитата дня</span>
+      <blockquote id="daily-text">Загрузка...</blockquote>
+      <p class="author" id="daily-author"></p>
+    </section>
+
+    <!-- Генератор -->
+    <section class="card">
+      <div class="categories" id="categories">
+        <button class="chip active" data-category="all">Все</button>
+        <button class="chip" data-category="motivation">Мотивация</button>
+        <button class="chip" data-category="love">Любовь</button>
+        <button class="chip" data-category="life">Жизнь</button>
+        <button class="chip" data-category="success">Успех</button>
+        <button class="chip" data-category="philosophy">Философия</button>
+      </div>
+
+      <div class="quote-box">
+        <blockquote id="quote-text">Нажмите «Новая цитата»</blockquote>
+        <p class="author" id="quote-author"></p>
+      </div>
+
+      <div class="actions">
+        <button id="new-btn" class="btn primary">Новая цитата</button>
+        <button id="fav-btn" class="btn">♡ В избранное</button>
+        <button id="copy-btn" class="btn">Копировать</button>
+      </div>
+
+      <div class="share">
+        <span>Поделиться:</span>
+        <a id="share-telegram" target="_blank" rel="noopener">Telegram</a>
+        <a id="share-whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="share-twitter" target="_blank" rel="noopener">X</a>
+        <button id="share-native" class="link-btn">Другое</button>
+      </div>
+    </section>
+
+    <!-- Поиск -->
+    <section class="card">
+      <h2>Поиск</h2>
+      <form id="search-form" class="search-form">
+        <input type="text" id="search-input" placeholder="Автор или ключевое слово" required />
+        <button type="submit" class="btn primary">Найти</button>
+      </form>
+      <div id="search-results" class="list"></div>
+    </section>
+
+    <!-- Избранное -->
+    <section class="card">
+      <h2>Избранное</h2>
+      <div id="favorites" class="list"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
