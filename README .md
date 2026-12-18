@@ -68,7 +68,7 @@ QuoteNow показывает случайные цитаты известных
 1. Скачайте репозиторий или клонируйте его:
 
 ```
-git clone https://github.com/simplemuddyskibidy/WEB-Programming-Quote-project.git
+git clone https://github.com/simplemuddySkibidy/WEB-Programming-Quote-generator-project.git
 ```
 
 2. Откройте файл index.html в браузере. Нужен интернет.
