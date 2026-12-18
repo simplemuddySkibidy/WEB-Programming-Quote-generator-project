@@ -9,8 +9,8 @@
 - Студент: Нурболот Карыбеков
 - Группа: SCA-25B
 - Университет: Международный университет Ала-Тоо
-- Дизайн в Figma: ССЫЛКА_НА_FIGMA
-- Презентация: ССЫЛКА_НА_GOOGLE_DRIVE
+- Дизайн в Figma: https://www.figma.com/design/vxjPfKI4Y3OCe0ITXOtFBz/Untitled?node-id=0-1&t=Q2NHd3DvpjvgppV1-1
+- Презентация: https://drive.google.com/file/d/1PW2sIONJl1pnAIegpa6s4yMV9RC7219d/view?usp=sharing
 
 ## О проекте
 
