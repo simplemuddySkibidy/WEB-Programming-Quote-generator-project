@@ -1,6 +1,6 @@
 # QuoteNow — генератор цитат
 
-Ссылка на сайт: https://simplemuddyskibidy.github.io/WEB-Programming-Quote-project/
+Ссылка на сайт: https://simplemuddyskibidy.github.io/WEB-Programming-Quote-generator-project/
 
 Сайт открывается сразу по ссылке, ничего устанавливать не нужно.
 
